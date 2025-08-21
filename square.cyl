@@ -1,0 +1,3 @@
+%% simple square functions
+dup *
+print

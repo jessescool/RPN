@@ -1,0 +1,8 @@
+#t
+#t
+#t
+print
+
+{ 1 2 } dup
+==
+print

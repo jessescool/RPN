@@ -1,0 +1,16 @@
+#t
+{ 1 5 + }
+5
+if
+print
+clear
+5
+{ 1 5 + }
+{ 3 5 *}
+if
+print
+clear
+5
+7
+{ 3 5 *}
+if

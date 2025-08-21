@@ -1,0 +1,12 @@
+%%% just does some really simple stuff, testing basic functionality
+1
+2
++
+
+{ 1 5 9 * * } 
+{ 45 }
+exec
+swap exec
+==
+print
+

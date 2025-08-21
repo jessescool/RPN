@@ -1,0 +1,16 @@
+%%% an implementation of the crazy 3n+1 math problem
+%%% also called the Collatz Conjecture, it has yet to be proven that all
+%%% integers go to 1
+
+dup
+2 mod
+0 ==
+{ 2 / }
+{ 3 * 1 + }
+if
+print
+dup
+1 ==
+{ }
+{ { 3nplus1.cylc } file }
+if

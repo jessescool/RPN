@@ -1,0 +1,6 @@
+%%% tests whether a .cyl can call another file, in this case we'll call
+%%% 3nplus1.cylc
+
+10 *
+{ 3nplus1.cylc }
+file

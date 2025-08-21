@@ -1,0 +1,5 @@
+%%% cubes the top stack member
+dup
+dup
+*
+*

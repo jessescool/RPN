@@ -1,0 +1,10 @@
+1
+dup
++
+print
+clear
+
+#t dup ==
+print
+
+{ 1 2 + } dup ==

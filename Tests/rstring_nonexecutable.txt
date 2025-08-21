@@ -1,0 +1,9 @@
+{ terrible }
+{ horrible }
+{ very bad { day } }
+exec
+exec
+exec
+exec
+exec
+exec

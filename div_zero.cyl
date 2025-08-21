@@ -1,0 +1,4 @@
+%%% divides and mods by zero
+10 0 mod
+8 0 /
+print

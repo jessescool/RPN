@@ -1,0 +1,35 @@
+1
+1
+==
+print
+1 2 
+clear
+
+-100 80 >
+print
+
+-100 -100 >
+print
+
+print
+
+{ test } { test } ==
+print
+
+-100 9 <
+print
+
+100 100 <=
+print
+
+100 100 >= print
+
+{ test } { test } >
+print
+
+#t #f == print
+#f #f == print
+#t #t == print
+
+#t #f > print
+#f #t > print

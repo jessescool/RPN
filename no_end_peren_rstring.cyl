@@ -1,0 +1,4 @@
+%%% tests the file input of an rstring with no closing brace
+5
+6
+{ 1 5 6

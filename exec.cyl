@@ -1,0 +1,10 @@
+%%% tests the exec command within a cylc file
+
+{ 2 3 * }
+{ 5 4 + }
+exec
+exec
+
+{ 5 6 7 - + { 5 6 * } }
+exec
+exec
