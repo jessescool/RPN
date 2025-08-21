@@ -1,6 +1,0 @@
-10
-0 /
-clear
-5
-0 mod
-clear

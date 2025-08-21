@@ -1,6 +1,0 @@
-#f
-print
-not
-print
-not
-print
