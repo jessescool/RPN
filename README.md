@@ -2,8 +2,6 @@
 
 **3/5/23**
 
-## Purpose
-
 I use this type of calculator when I do arithmetic. Popular with accountants, the OG
 was the HP-16C (iconic). HP still makes the HP Prime (which I used in high school). My favorite
 implementation is by PCalc on iPhone.
@@ -54,14 +52,6 @@ Commands may be found in `RPNCalc.h` and their detailed actions in `RPNCalc.cpp`
 - `quit`: quits the calculator
 
 Worth elaboring on is the `file` command. Small subprograms may be built via the `.cyl` interface, which Mark Sheldon can tell you more about. These files are translated into `.cylc` files, which can be read by the `file` command and executed within the RPNCalc program. They can be incredibly powerful.
-
-
-## Structure
-
-RPNCalc relies heavily on the `stack` data structure, a simple yet useful structure with comparativly limited access. A client may read and write to a stack only to the topmost item. This item can be accessed via `top`, removed via `pop` and replace with an item via `push(item)`. The `size` of the stack and if it `isEmpty` may also be accessed. The user may `clear` the stack.
-
-Stack exemplify the computer science comcept of abstraction. The stack structure functionality is included in other structures like lists and vectors. In other words, the `stack` structure is a subset of other structures. This limits the behavior of the client, working around the constraints of the stack structure. Stacks force the client to focus on just one item at a time, which can be an invaluable feature for programs like RPNCalc.
-
 
 ## Testing
 
